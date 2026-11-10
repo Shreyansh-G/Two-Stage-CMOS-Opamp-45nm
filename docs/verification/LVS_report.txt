@@ -1,0 +1,57 @@
+LVS REPORT - opamp schematic vs opamp layout (library opamp_45nm)
+Tool      : Cadence Assura 4.1, gpdk045 extraction rules (extract.rul)
+Run date  : 23 Apr 2025
+Result    : Schematic and Layout Match
+
+== Cell comparison (opamp.csm) ==
+Schematic                      | Layout                      | Status
+-------------------------------------------------------------------------------
+opamp schematic opamp_45nm     | opamp layout opamp_45nm     | matched      
+
+Schematic and Layout Match
+
+== Device statistics (opamp.cls) ==
+*******************************************************************************
+****** opamp schematic opamp_45nm  <vs>  opamp layout opamp_45nm
+*******************************************************************************
+
+Filter/Reduce statistics only. Network matching was OK.
+                                                                                                                                                                   
+Pre-expand Statistics                      
+======================                          Original       
+Cell/Device                               schematic  layout
+(g45pcap2) MOS                                    1       1
+(g45n2svt) MOS                                    5       7*
+(g45p2svt) MOS                                    3       5*
+                                             ------  ------
+Total                                             9      13
+
+Reduce Statistics
+=================                               Original             Reduced
+Cell/Device                               schematic  layout   schematic  layout
+(g45n2svt) MOS                                    5       7*          5       5
+(g45p2svt) MOS                                    3       5*          3       3
+(g45pcap2) MOS                                    1       1           1       1
+                                             ------  ------      ------  ------
+Total                                             9      13           9       9
+
+Schematic and Layout Match
+
+== Pin labels found in the layout (opamp.erc) ==
+
+ Label in cell 'opamp layout opamp_45nm':
+  info: Assign pin label "INN" at (0.0400, 2.8900) to layer `metal2_conn'.
+  info: Assign pin label "INP" at (0.0400, 3.4800) to layer `metal2_conn'.
+  info: Assign pin label "VBIAS" at (0.0400, 4.3250) to layer `metal2_conn'.
+  info: Assign pin label "VSS" at (7.9925, 0.0400) to layer `metal2_conn'.
+  info: Assign pin label "OUT" at (15.9450, 8.3800) to layer `metal2_conn'.
+  info: Assign pin label "VDD" at (7.9925, 16.7150) to layer `metal2_conn'.
+
+***** End of Label Report *****
+
+
+
+== Warnings (opamp.wrn) ==
+WARNINGS & ERRORS found in Assura NVN Run Log file
+*WARNING* deleteCellPin - Unable to find cell 'g45inds'
+(g45inds is the PDK's inductor cell. This design has no inductor, so the warning is harmless.)

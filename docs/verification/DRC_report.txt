@@ -1,0 +1,840 @@
+DRC REPORT - opamp (library opamp_45nm, view layout)
+Tool      : Cadence Assura 4.1, gpdk045 DRC rule deck (assuraDRC.rul)
+Run date  : 23 Apr 2025
+Result    : 0 errors   (Total rules checked = 8601)
+
+Extracted from the original Assura run log (drc1.log). Every rule group below reports 0.
+
+--------------------------------------------------------------------------------
+Rule      Message                                    FlatCount     RealCount
+--------------------------------------------------------------------------------
+(    1)  dataAuditErrors                                     0            0
+(    2)  non45Errors                                         0            0
+(    3)  offGridErrors                                       0            0
+(    4)  offGridShapeErrors: off grid polygon on             0            0
+(    5)  offGridShapeErrors: off grid polygon on             0            0
+(    6)  offGridShapeErrors: off grid polygon on             0            0
+(    7)  offGridShapeErrors: off grid polygon on             0            0
+(    8)  offGridShapeErrors: off grid polygon on             0            0
+(    9)  offGridShapeErrors: off grid polygon on             0            0
+(   10)  offGridShapeErrors: off grid polygon on             0            0
+(   11)  offGridShapeErrors: off grid polygon on             0            0
+(   12)  offGridShapeErrors: off grid polygon on             0            0
+(   13)  offGridShapeErrors: off grid polygon on             0            0
+(   14)  offGridShapeErrors: off grid polygon on             0            0
+(   15)  offGridShapeErrors: off grid polygon on             0            0
+(   16)  offGridShapeErrors: off grid polygon on             0            0
+(   17)  offGridShapeErrors: off grid polygon on             0            0
+(   18)  offGridShapeErrors: off grid polygon on             0            0
+(   19)  offGridShapeErrors: off grid polygon on             0            0
+(   20)  offGridShapeErrors: off grid polygon on             0            0
+(   21)  offGridShapeErrors: off grid polygon on             0            0
+(   22)  offGridShapeErrors: off grid polygon on             0            0
+(   23)  offGridShapeErrors: off grid polygon on             0            0
+(   24)  offGridShapeErrors: off grid polygon on             0            0
+(   25)  offGridShapeErrors: off grid polygon on             0            0
+(   26)  offGridShapeErrors: off grid polygon on             0            0
+(   27)  offGridShapeErrors: off grid polygon on             0            0
+(   28)  offGridShapeErrors: off grid polygon on             0            0
+(   29)  offGridShapeErrors: off grid polygon on             0            0
+(   30)  offGridShapeErrors: off grid polygon on             0            0
+(   31)  offGridShapeErrors: off grid polygon on             0            0
+(   32)  offGridShapeErrors: off grid polygon on             0            0
+(   33)  offGridShapeErrors: off grid polygon on             0            0
+(   34)  offGridShapeErrors: off grid polygon on             0            0
+(   35)  offGridShapeErrors: off grid polygon on             0            0
+(   36)  offGridShapeErrors: off grid polygon on             0            0
+(   37)  offGridShapeErrors: off grid polygon on             0            0
+(   38)  offGridShapeErrors: off grid polygon on             0            0
+(   39)  offGridShapeErrors: off grid polygon on             0            0
+(   40)  offGridShapeErrors: off grid polygon on             0            0
+(   41)  offGridShapeErrors: off grid polygon on             0            0
+(   42)  offGridShapeErrors: off grid polygon on             0            0
+(   43)  offGridShapeErrors: off grid polygon on             0            0
+(   44)  offGridShapeErrors: off grid polygon on             0            0
+(   45)  offGridShapeErrors: off grid polygon on             0            0
+(   46)  offGridShapeErrors: off grid polygon on             0            0
+(   47)  offGridShapeErrors: off grid polygon on             0            0
+(   48)  offGridShapeErrors: off grid polygon on             0            0
+(   49)  offGridShapeErrors: off grid polygon on             0            0
+(   50)  offGridShapeErrors: off grid polygon on             0            0
+(   51)  offGridShapeErrors: off grid polygon on             0            0
+(   52)  offGridShapeErrors: off grid polygon on             0            0
+(   53)  offGridShapeErrors: off grid polygon on             0            0
+(   54)  offGridShapeErrors: off grid polygon on             0            0
+(   55)  offGridShapeErrors: off grid polygon on             0            0
+(   56)  offGridShapeErrors: off grid polygon on             0            0
+(   57)  offGridShapeErrors: off grid polygon on             0            0
+(   58)  offGridShapeErrors: off grid polygon on             0            0
+(   59)  non45 degree polygon on layer Bondpad               0            0
+(   60)  non45 degree polygon on layer CapMetal              0            0
+(   61)  non45 degree polygon on layer Cont                  0            0
+(   62)  non45 degree polygon on layer ESDdummy              0            0
+(   63)  non45 degree polygon on layer INDdummy              0            0
+(   64)  non45 degree polygon on layer M1Resdum              0            0
+(   65)  non45 degree polygon on layer M2Resdum              0            0
+(   66)  non45 degree polygon on layer M3Resdum              0            0
+(   67)  non45 degree polygon on layer M4Resdum              0            0
+(   68)  non45 degree polygon on layer M5Resdum              0            0
+(   69)  non45 degree polygon on layer M6Resdum              0            0
+(   70)  non45 degree polygon on layer M7Resdum              0            0
+(   71)  non45 degree polygon on layer M8Resdum              0            0
+(   72)  non45 degree polygon on layer M9Resdum              0            0
+(   73)  non45 degree polygon on layer M10Resdum             0            0
+(   74)  non45 degree polygon on layer M11Resdum             0            0
+(   75)  non45 degree polygon on layer Metal1                0            0
+(   76)  non45 degree polygon on layer Metal2                0            0
+(   77)  non45 degree polygon on layer Metal3                0            0
+(   78)  non45 degree polygon on layer Metal4                0            0
+(   79)  non45 degree polygon on layer Metal5                0            0
+(   80)  non45 degree polygon on layer Metal6                0            0
+(   81)  non45 degree polygon on layer Metal7                0            0
+(   82)  non45 degree polygon on layer Metal8                0            0
+(   83)  non45 degree polygon on layer Metal9                0            0
+(   84)  non45 degree polygon on layer Metal10               0            0
+(   85)  non45 degree polygon on layer Metal11               0            0
+(   86)  non45 degree polygon on layer NPNdummy              0            0
+(   87)  non45 degree polygon on layer Nburied               0            0
+(   88)  non45 degree polygon on layer Nhvt                  0            0
+(   89)  non45 degree polygon on layer Nimp                  0            0
+(   90)  non45 degree polygon on layer Nlvt                  0            0
+(   91)  non45 degree polygon on layer Nwell                 0            0
+(   92)  non45 degree polygon on layer Nzvt                  0            0
+(   93)  non45 degree polygon on layer Oxide                 0            0
+(   94)  non45 degree polygon on layer Oxide_thk             0            0
+(   95)  non45 degree polygon on layer PNPdummy              0            0
+(   96)  non45 degree polygon on layer Phvt                  0            0
+(   97)  non45 degree polygon on layer Pimp                  0            0
+(   98)  non45 degree polygon on layer Plvt                  0            0
+(   99)  non45 degree polygon on layer Poly                  0            0
+(  100)  non45 degree polygon on layer Psub                  0            0
+(  101)  non45 degree polygon on layer ResWdum               0            0
+(  102)  non45 degree polygon on layer Resdum                0            0
+(  103)  non45 degree polygon on layer SiProt                0            0
+(  104)  non45 degree polygon on layer Via1                  0            0
+(  105)  non45 degree polygon on layer Via2                  0            0
+(  106)  non45 degree polygon on layer Via3                  0            0
+(  107)  non45 degree polygon on layer Via4                  0            0
+(  108)  non45 degree polygon on layer Via5                  0            0
+(  109)  non45 degree polygon on layer Via6                  0            0
+(  110)  non45 degree polygon on layer Via7                  0            0
+(  111)  non45 degree polygon on layer Via8                  0            0
+(  112)  non45 degree polygon on layer Via9                  0            0
+(  113)  non45 degree polygon on layer Via10                 0            0
+(  114)  acute angle on layer Bondpad                        0            0
+(  115)  acute angle on layer ESDdummy                       0            0
+(  116)  acute angle on layer INDdummy                       0            0
+(  117)  acute angle on layer M1Resdum                       0            0
+(  118)  acute angle on layer M2Resdum                       0            0
+(  119)  acute angle on layer M3Resdum                       0            0
+(  120)  acute angle on layer M4Resdum                       0            0
+(  121)  acute angle on layer M5Resdum                       0            0
+(  122)  acute angle on layer M6Resdum                       0            0
+(  123)  acute angle on layer M7Resdum                       0            0
+(  124)  acute angle on layer M8Resdum                       0            0
+(  125)  acute angle on layer M9Resdum                       0            0
+(  126)  acute angle on layer M10Resdum                      0            0
+(  127)  acute angle on layer M11Resdum                      0            0
+(  128)  acute angle on layer NPNdummy                       0            0
+(  129)  acute angle on layer PNPdummy                       0            0
+(  130)  acute angle on layer Psub                           0            0
+(  131)  acute angle on layer ResWdum                        0            0
+(  132)  acute angle on layer Resdum                         0            0
+(  133)  NZVT.X.4: Only one Oxide region may be i            0            0
+(  134)  BONDPAD.L.1: Bondpad length must be >= 6            0            0
+(  135)  NBL.X.1: Nburied must have an Nwell isol            0            0
+(  136)  NZVT.O.1: Minimum and maximum Nzvt to Ac            0            0
+(  137)  VIAk.X.3_VIAk.X.4: Metal1 through Metal6            0            0
+(  138)  VIAk.X.3_VIAk.X.4: Metal2 through Metal7            0            0
+(  139)  VIAk.X.3_VIAk.X.4: Metal3 through Metal8            0            0
+(  140)  VIAk.X.3_VIAk.X.4: Metal4 through Metal9            0            0
+(  141)  POLY.SE.3: Maximum Poly segment length (            0            0
+(  142)  VIA1.E.3: At least 2 Via1 must be used t            0            0
+(  143)  VIA2.E.3: At least 2 Via2 must be used t            0            0
+(  144)  VIA3.E.3: At least 2 Via3 must be used t            0            0
+(  145)  VIA4.E.3: At least 2 Via4 must be used t            0            0
+(  146)  VIA5.E.3: At least 2 Via5 must be used t            0            0
+(  147)  VIA6.E.3: At least 2 Via6 must be used t            0            0
+(  148)  VIA7.E.3: At least 2 Via7 must be used t            0            0
+(  149)  VIA8.E.3: At least 2 Via8 must be used t            0            0
+(  150)  BONDPAD.SP.5: Bondpad Metal1 slot to Bon            0            0
+(  151)  BONDPAD.W.4: Bondpad Metal1 slot width m            0            0
+(  152)  BONDPAD.R.1: Minimum Bondpad Via1 inside            0            0
+(  153)  BONDPAD.SP.5: Bondpad Metal2 slot to Bon            0            0
+(  154)  BONDPAD.W.4: Bondpad Metal2 slot width m            0            0
+(  155)  BONDPAD.R.1: Minimum Bondpad Via2 inside            0            0
+(  156)  BONDPAD.SP.5: Bondpad Metal3 slot to Bon            0            0
+(  157)  BONDPAD.W.4: Bondpad Metal3 slot width m            0            0
+(  158)  BONDPAD.R.1: Minimum Bondpad Via3 inside            0            0
+(  159)  BONDPAD.SP.5: Bondpad Metal4 slot to Bon            0            0
+(  160)  BONDPAD.W.4: Bondpad Metal4 slot width m            0            0
+(  161)  BONDPAD.R.1: Minimum Bondpad Via4 inside            0            0
+(  162)  BONDPAD.SP.5: Bondpad Metal5 slot to Bon            0            0
+(  163)  BONDPAD.W.4: Bondpad Metal5 slot width m            0            0
+(  164)  BONDPAD.R.1: Minimum Bondpad Via5 inside            0            0
+(  165)  BONDPAD.SP.5: Bondpad Metal6 slot to Bon            0            0
+(  166)  BONDPAD.W.4: Bondpad Metal6 slot width m            0            0
+(  167)  BONDPAD.R.1: Minimum Bondpad Via6 inside            0            0
+(  168)  BONDPAD.SP.5: Bondpad Metal7 slot to Bon            0            0
+(  169)  BONDPAD.W.4: Bondpad Metal7 slot width m            0            0
+(  170)  BONDPAD.R.1: Minimum Bondpad Via7 inside            0            0
+(  171)  BONDPAD.SP.5: Bondpad Metal8 slot to Bon            0            0
+(  172)  BONDPAD.W.4: Bondpad Metal8 slot width m            0            0
+(  173)  BONDPAD.R.1: Minimum Bondpad Via8 inside            0            0
+(  174)  BONDPAD.SP.5: Bondpad Metal9 slot to Bon            0            0
+(  175)  BONDPAD.W.4: Bondpad Metal9 slot width m            0            0
+(  176)  BONDPAD.R.2: Minimum Bondpad Via9 inside            0            0
+(  177)  BONDPAD.SP.5: Bondpad Metal10 slot to Bo            0            0
+(  178)  BONDPAD.W.4: Bondpad Metal10 slot width             0            0
+(  179)  BONDPAD.R.2: Minimum Bondpad Via10 insid            0            0
+(  180)  OXIDE.L.1_OXIDE.L.2: Maximum Oxide lengt            0            0
+(  181)  BONDPAD.W.5: Bondpad Metal1 outside Meta            0            0
+(  182)  BONDPAD.W.5: Bondpad Metal2 outside Meta            0            0
+(  183)  BONDPAD.W.5: Bondpad Metal3 outside Meta            0            0
+(  184)  BONDPAD.W.5: Bondpad Metal4 outside Meta            0            0
+(  185)  BONDPAD.W.5: Bondpad Metal5 outside Meta            0            0
+(  186)  BONDPAD.W.5: Bondpad Metal6 outside Meta            0            0
+(  187)  BONDPAD.W.5: Bondpad Metal7 outside Meta            0            0
+(  188)  BONDPAD.W.5: Bondpad Metal8 outside Meta            0            0
+(  189)  BONDPAD.W.5: Bondpad Metal9 outside Meta            0            0
+(  190)  BONDPAD.W.5: Bondpad Metal10 outside Met            0            0
+(  191)  VIA1.X.2: Metal1 must connect to Metal2             0            0
+(  192)  VIA2.X.2: Metal2 must connect to Metal3             0            0
+(  193)  VIA3.X.2: Metal3 must connect to Metal4             0            0
+(  194)  VIA4.X.2: Metal4 must connect to Metal5             0            0
+(  195)  VIA5.X.2: Metal5 must connect to Metal6             0            0
+(  196)  VIA6.X.2: Metal6 must connect to Metal7             0            0
+(  197)  VIA7.X.2: Metal7 must connect to Metal8             0            0
+(  198)  VIA8.X.2: Metal8 must connect to Metal9             0            0
+(  199)  VIA1.X.1: Metal1 must connect to Metal2             0            0
+(  200)  VIA2.X.1: Metal2 must connect to Metal3             0            0
+(  201)  VIA3.X.1: Metal3 must connect to Metal4             0            0
+(  202)  VIA4.X.1: Metal4 must connect to Metal5             0            0
+(  203)  VIA5.X.1: Metal5 must connect to Metal6             0            0
+(  204)  VIA6.X.1: Metal6 must connect to Metal7             0            0
+(  205)  VIA7.X.1: Metal7 must connect to Metal8             0            0
+(  206)  VIA8.X.1: Metal8 must connect to Metal9             0            0
+(  207)  BONDPAD.B.1A: Bondpad Metal1 must have b            0            0
+(  208)  BONDPAD.B.1A: Bondpad Metal2 must have b            0            0
+(  209)  BONDPAD.B.1A: Bondpad Metal3 must have b            0            0
+(  210)  BONDPAD.B.1A: Bondpad Metal4 must have b            0            0
+(  211)  BONDPAD.B.1A: Bondpad Metal5 must have b            0            0
+(  212)  BONDPAD.B.1A: Bondpad Metal6 must have b            0            0
+(  213)  BONDPAD.B.1A: Bondpad Metal7 must have b            0            0
+(  214)  BONDPAD.B.1A: Bondpad Metal8 must have b            0            0
+(  215)  BONDPAD.B.1A: Bondpad Metal9 must have b            0            0
+(  216)  BONDPAD.B.1A: Bondpad Metal10 must have             0            0
+(  217)  BONDPAD.B.1A: Bondpad Metal11 must have             0            0
+(  218)  ptap_StampErrorFloat                                0            0
+(  219)  ptap_StampErrorMult                                 0            0
+(  220)  ptap_StampErrorConnect                              0            0
+(  221)  psubstrate_StampErrorFloat                          0            0
+(  222)  psubstrate_StampErrorMult                           0            0
+(  223)  psubstrate_StampErrorConnect                        0            0
+(  224)  ntap_StampErrorFloat                                0            0
+(  225)  ntap_StampErrorMult                                 0            0
+(  226)  ntap_StampErrorConnect                              0            0
+(  227)  nwell_conn_StampErrorFloat                          0            0
+(  228)  nwell_conn_StampErrorMult                           0            0
+(  229)  nwell_conn_StampErrorConnect                        0            0
+(  230)  nb_tap_StampErrorFloat                              0            0
+(  231)  nb_tap_StampErrorMult                               0            0
+(  232)  nb_tap_StampErrorConnect                            0            0
+(  233)  Nburied_StampErrorFloat                             0            0
+(  234)  Nburied_StampErrorMult                              0            0
+(  235)  Nburied_StampErrorConnect                           0            0
+(  236)  NBL.W.1: Minimum Nburied Width >= 0.8 um            0            0
+(  237)  NBL.E.1: Minimum Nburied to Nwell enclos            0            0
+(  238)  NBL.E.1: Minimum Nburied to Nwell enclos            0            0
+(  239)  NBL.SP.1: Minimum Nburied to Nburied spa            0            0
+(  240)  NBL.SE.1: Minimum Nburied to non-related            0            0
+(  241)  NBL.SE.1: Minimum Nburied to non-related            0            0
+(  242)  NBL.SE.2: Minimum Nburied to non-related            0            0
+(  243)  NBL.SE.2: Minimum Nburied to non-related            0            0
+(  244)  NBL.SE.3: Minimum Nwell ring (on Nburied            0            0
+(  245)  NBL.SE.3: Minimum Nwell ring (on Nburied            0            0
+(  246)  NBL.SE.4: Minimum Nwell ring (on Nburied            0            0
+(  247)  NBL.SE.4: Minimum Nwell ring (on Nburied            0            0
+(  248)  NW.SP.1: Minimum Nwell spacing to Nwell             0            0
+(  249)  NW.SP.1: Minimum Nwell spacing to Nwell             0            0
+(  250)  NW.SP.2: Minimum Nwell spacing to Nwell             0            0
+(  251)  NW.SP.2: Minimum Nwell spacing to Nwell             0            0
+(  252)  NW.SP.2: Minimum Nwell spacing to Nwell             0            0
+(  253)  NW.W.1: Minimum Nwell Width >= 0.3 um               0            0
+(  254)  NW.SP.2: Minimum Nwell spacing to Nwell             0            0
+(  255)  NW.SE.2: Minimum Nwell spacing to P+ Act            0            0
+(  256)  NW.SE.2: Minimum Nwell spacing to P+ Act            0            0
+(  257)  NW.SE.1: Minimum Nwell spacing to N+ Act            0            0
+(  258)  NW.SE.1: Minimum Nwell spacing to N+ Act            0            0
+(  259)  NW.SE.3: Minimum Nwell spacing to N+ 1.8            0            0
+(  260)  NW.SE.3: Minimum Nwell spacing to N+ 1.8            0            0
+(  261)  NW.SE.4: Minimum Nwell spacing to P+ 1.8            0            0
+(  262)  NW.SE.4: Minimum Nwell spacing to P+ 1.8            0            0
+(  263)  NW.E.1: Minimum Nwell enclosure of N+ Ac            0            0
+(  264)  NW.E.1: Minimum Nwell enclosure of N+ Ac            0            0
+(  265)  NW.E.2: Minimum Nwell enclosure of P+ Ac            0            0
+(  266)  NW.E.2: Minimum Nwell enclosure of P+ Ac            0            0
+(  267)  NW.E.3: Minimum Nwell enclosure of N+ 1.            0            0
+(  268)  NW.E.3: Minimum Nwell enclosure of N+ 1.            0            0
+(  269)  NW.E.4: Minimum Nwell enclosure of P+ 1.            0            0
+(  270)  NW.E.4: Minimum Nwell enclosure of P+ 1.            0            0
+(  271)  NW.A.1: Minimum Nwell area >= 0.18 um               0            0
+(  272)  NW.EA.1: Minimum Nwell enclosed area >=             0            0
+(  273)  NWR.SE.1: Minimum Resist Protect Oxide t            0            0
+(  274)  NWR.E.1: Minimum Active Area to Nwell (i            0            0
+(  275)  NWR.E.2: Minimum salicided Nwell to Cont            0            0
+(  276)  NWR.E.2: Minimum salicided Nwell to Cont            0            0
+(  277)  NWR.X.1: Thick Oxide is NOT allowed over            0            0
+(  278)  NWR.O.1: Minimum N+ Implant to Resist Pr            0            0
+(  279)  OXIDE.W.1: Minimum Active Area width >=             0            0
+(  280)  OXIDE.W.2.1.1: Minimum 1.1V N-channel ga            0            0
+(  281)  OXIDE.W.2.1.2: Minimum 1.8V N-channel ga            0            0
+(  282)  OXIDE.W.2.2.1: Minimum 1.1V P-channel ga            0            0
+(  283)  OXIDE.W.2.2.2: Minimum 1.8V P-channel ga            0            0
+(  284)  OXIDE.W.3: Minimum Active Area bent 45 d            0            0
+(  285)  OXIDE.SP.1: Minimum N+ Active Area to N+            0            0
+(  286)  OXIDE.SP.2: Minimum P+ Active Area to P+            0            0
+(  287)  OXIDE.SP.3: Minimum N+ Active Area to P+            0            0
+(  288)  OXIDE.SE.1: Minimum Active Area to Thick            0            0
+(  289)  OXIDE.SP.4: Minimum Active Area bent 45             0            0
+(  290)  OXIDE.A.1: Minimum area for Active Area             0            0
+(  291)  OXIDE.EA.1: Minimum Active Area enclosed            0            0
+(  292)  OXIDE.X.1: Oxide must be covered by N+ I            0            0
+(  293)  OXIDER.SE.2: Minimum Active Resistor to             0            0
+(  294)  OXIDER.SE.2: Minimum Active Resistor to             0            0
+(  295)  OXIDER.SE.2: Minimum Active Resistor to             0            0
+(  296)  OXIDER.SE.2: Minimum Active Resistor to             0            0
+(  297)  OXIDER.E.1: Minimum Salicide Block to Ac            0            0
+(  298)  OXIDER.X.1: Oxide resistors must have N+            0            0
+(  299)  OXIDETHK.W.1: Minimum Thick Active Area             0            0
+(  300)  OXIDETHK.SP.1: Minimum Thick Active Area            0            0
+(  301)  OXIDETHK.SP.2: Minimum Thick Active Area            0            0
+(  302)  OXIDETHK.SE.1: Minimum N+ 1.8V Active Ar            0            0
+(  303)  OXIDETHK.SE.2: Minimum P+ 1.8V Active Ar            0            0
+(  304)  OXIDETHK.SE.3: Minimum N+ 1.8V Active Ar            0            0
+(  305)  OXIDETHK.E.1: Minimum Thick Active Area             0            0
+(  306)  OXIDETHK.SE.5: Minimum Thick Active Area            0            0
+(  307)  OXIDETHK.SE.5: Minimum Thick Active Area            0            0
+(  308)  OXIDETHK.E.2: Minimum Thick Active Area             0            0
+(  309)  NHVT.W.1: Minimum Nhvt width >= 0.12                0            0
+(  310)  NHVT.SP.1: Minimum Nhvt spacing >= 0.12             0            0
+(  311)  NHVT.X.2: Nhvt is NOT allowed on Nwell              0            0
+(  312)  NHVT.X.3: Nhvt is NOT allowed on P+ Oxid            0            0
+(  313)  NHVT.X.4: Nhvt is NOT allowed on Nzvt               0            0
+(  314)  PHVT.W.1: Minimum Phvt width >= 0.12                0            0
+(  315)  PHVT.SP.1: Minimum Phvt spacing >= 0.12             0            0
+(  316)  PHVT.X.2: Phvt is NOT allowed outside Nw            0            0
+(  317)  PHVT.X.3: Phvt is NOT allowed on N+ Oxid            0            0
+(  318)  PHVT.X.4: Phvt is NOT allowed on Nzvt               0            0
+(  319)  NLVT.W.1: Minimum Nlvt width >= 0.12                0            0
+(  320)  NLVT.SP.1: Minimum Nlvt spacing >= 0.12             0            0
+(  321)  NLVT.X.2: Nlvt is NOT allowed on Nwell              0            0
+(  322)  NLVT.X.3: Nlvt is NOT allowed on P+ Oxid            0            0
+(  323)  NLVT.X.4: Nlvt is NOT allowed on Nzvt               0            0
+(  324)  PLVT.W.1: Minimum Plvt width >= 0.12                0            0
+(  325)  PLVT.SP.1: Minimum Plvt spacing >= 0.12             0            0
+(  326)  PLVT.X.2: Plvt is NOT allowed outside Nw            0            0
+(  327)  PLVT.X.3: Plvt is NOT allowed on N+ Oxid            0            0
+(  328)  PLVT.X.4: Plvt is NOT allowed on Nzvt               0            0
+(  329)  NZVT.W.1: Minimum Nzvt width >= 0.35 um             0            0
+(  330)  NZVT.SP.1: Minimum Nzvt to Nzvt spacing             0            0
+(  331)  NZVT.SE.1: Minimum Nzvt to Active spacin            0            0
+(  332)  NZVT.SE.1: Minimum Nzvt to Active spacin            0            0
+(  333)  NZVT.SE.2: Minimum Nzvt to Nwell spacing            0            0
+(  334)  NZVT.SE.2: Minimum Nzvt to Nwell spacing            0            0
+(  335)  NZVT.E.1: Minimum N+ Poly gate end cap t            0            0
+(  336)  NZVT.L.1: Minimum Native device Poly gat            0            0
+(  337)  NZVT.W.2: Minimum Native device Poly gat            0            0
+(  338)  NZVT.X.3: P+ Oxide is NOT allowed in Nzv            0            0
+(  339)  POLY.W.1: Minimum 1.1V N-channel gate le            0            0
+(  340)  POLY.W.2: Minimum 1.1V P-channel gate le            0            0
+(  341)  POLY.W.3: Minimum 1.8V N-channel gate le            0            0
+(  342)  POLY.W.4: Minimum 1.8V P-channel gate le            0            0
+(  343)  POLY.W.5: Minimum Poly interconnect widt            0            0
+(  344)  POLY.SP.1: Minimum Poly resistor space >            0            0
+(  345)  POLY.SP.2: Minimum Poly gate space  >= 0            0            0
+(  346)  POLY.SP.3: Minimum Poly interconnect spa            0            0
+(  347)  POLY.SP.4: Minimum gate space in thick a            0            0
+(  348)  POLY.E.1: Minimum N-channel gate extensi            0            0
+(  349)  POLY.E.1: Minimum N-channel gate extensi            0            0
+(  350)  POLY.E.2: Minimum P-channel gate extensi            0            0
+(  351)  POLY.E.2: Minimum P-channel gate extensi            0            0
+(  352)  POLY.SE.1_POLY.SE.2: Minimum Poly interc            0            0
+(  353)  POLY.E.3: Minimum Active Area (source/dr            0            0
+(  354)  POLY.W.6: Minimum bent Poly width >= 0.1            0            0
+(  355)  POLY.SP.5: Minimum bent Poly space >= 0.            0            0
+(  356)  POLY.X.1: Poly gate cannot have bends               0            0
+(  357)  POLY.X.2: Poly resistor cannot have bend            0            0
+(  358)  POLY.LN.1  Maximum Poly length [Poly wid            0            0
+(  359)  POLY.A.1: Minimum area for Poly intercon            0            0
+(  360)  POLY.EA.1: Minimum enclosed area for Pol            0            0
+(  361)  POLYR.E.1: Minimum Salicide Block to Pol            0            0
+(  362)  POLYR.E.2: Minimum N+ Implant to Poly us            0            0
+(  363)  POLYR.E.2: Minimum N+ Implant to Poly us            0            0
+(  364)  POLYR.E.3: Minimum P+ Implant to Poly us            0            0
+(  365)  POLYR.E.3: Minimum P+ Implant to Poly us            0            0
+(  366)  POLYR.SE.2: Minimum Poly resistor to oth            0            0
+(  367)  POLYR.SE.2: Minimum Poly resistor to oth            0            0
+(  368)  POLYR.SE.2: Minimum Poly resistor to oth            0            0
+(  369)  POLYR.SE.2: Minimum Poly resistor to oth            0            0
+(  370)  POLYR.SE.2: Minimum Poly resistor to oth            0            0
+(  371)  POLYR.SE.2: Minimum Poly resistor to oth            0            0
+(  372)  POLYR.X.1: Poly resistors must have N+ o            0            0
+(  373)  NIMP.W.1: Minimum N+ Implant width >= 0.            0            0
+(  374)  NIMP.SP.1: Minimum N+ Implant space >= 0            0            0
+(  375)  NIMP.E.1: Minimum N+ Implant to Active A            0            0
+(  376)  NIMP.O.1: Minimum N+ Implant to Active A            0            0
+(  377)  NIMP.SE.1: Minimum N+ Implant to P+ Acti            0            0
+(  378)  NIMP.SE.1: Minimum N+ Implant to P+ Acti            0            0
+(  379)  NIMP.E.2: Minimum N+ Implant to Active A            0            0
+(  380)  NIMP.E.3: Minimum N+ Implant to gate sid            0            0
+(  381)  NIMP.E.4: Minimum N+ Implant to gate (en            0            0
+(  382)  NIMP.E.4: Minimum N+ Implant to gate (en            0            0
+(  383)  NIMP.SE.2: Minimum N+ Implant to P+ Acti            0            0
+(  384)  NIMP.SE.2: Minimum N+ Implant to P+ Acti            0            0
+(  385)  NIMP.A.1: Minimum area for N+ Implant >=            0            0
+(  386)  NIMP.EA.1: Minimum N+ Implant ring enclo            0            0
+(  387)  NIMP.SE.3: Minimum N+ Implant to P+ gate            0            0
+(  388)  NIMP.SE.3: Minimum N+ Implant to P+ gate            0            0
+(  389)  NIMP.X.1: Nimp is NOT allowed over Pimp             0            0
+(  390)  PIMP.W.1: Minimum P+ Implant width >= 0.            0            0
+(  391)  PIMP.SP.1: Minimum P+ Implant space >= 0            0            0
+(  392)  PIMP.E.1: Minimum P+ Implant to Active A            0            0
+(  393)  PIMP.O.1: Minimum P+ Implant to Active A            0            0
+(  394)  PIMP.SE.1: Minimum P+ Implant to N+ Acti            0            0
+(  395)  PIMP.SE.1: Minimum P+ Implant to N+ Acti            0            0
+(  396)  PIMP.E.2: Minimum P+ Implant to Active A            0            0
+(  397)  PIMP.E.3: Minimum P+ Implant to gate sid            0            0
+(  398)  PIMP.E.4: Minimum P+ Implant to gate (en            0            0
+(  399)  PIMP.E.4: Minimum P+ Implant to gate (en            0            0
+(  400)  PIMP.SE.2: Minimum P+ Implant to N+ Acti            0            0
+(  401)  PIMP.SE.2: Minimum P+ Implant to N+ Acti            0            0
+(  402)  PIMP.A.1: Minimum area for P+ Implant >=            0            0
+(  403)  PIMP.EA.1: Minimum P+ Implant ring enclo            0            0
+(  404)  PIMP.SE.3: Minimum P+ Implant to N+ gate            0            0
+(  405)  PIMP.SE.3: Minimum P+ Implant to N+ gate            0            0
+(  406)  CONT.W.1: Maximum and minimum Contact wi            0            0
+(  407)  CONT.SP.1: Minimum Contact to Contact sp            0            0
+(  408)  CONT.SP.2: Space to three adjacent Conta            0            0
+(  409)  CONT.SE.1: Minimum Contact on Active Are            0            0
+(  410)  CONT.SE.1: Minimum Contact on Active Are            0            0
+(  411)  CONT.SE.2: Minimum Contact on 1.8V Activ            0            0
+(  412)  CONT.SE.2: Minimum Contact on 1.8V Activ            0            0
+(  413)  CONT.SE.3: Minimum gate Contact on Activ            0            0
+(  414)  CONT.SE.3: Minimum gate Contact on Activ            0            0
+(  415)  CONT.SE.4: Minimum 1.8V gate Contact on             0            0
+(  416)  CONT.SE.4: Minimum 1.8V gate Contact on             0            0
+(  417)  CONT.E.1: Minimum Active Area to Contact            0            0
+(  418)  CONT.E.1: Minimum Active Area to Contact            0            0
+(  419)  CONT.E.2: Minimum Poly to Contact enclos            0            0
+(  420)  CONT.E.2: Minimum Poly to Contact enclos            0            0
+(  421)  CONT.E.3: Minimum Poly to Contact enclos            0            0
+(  422)  CONT.E.4: Minimum N+/P+ Implant on Activ            0            0
+(  423)  CONT.E.4: Minimum N+/P+ Implant on Activ            0            0
+(  424)  CONT.E.4: Minimum N+/P+ Implant on Activ            0            0
+(  425)  CONT.E.4: Minimum N+/P+ Implant on Activ            0            0
+(  426)  CONT.X.1: Cont on gate is NOT allowed               0            0
+(  427)  CONT.X.2: Nimp edge is NOT allowed on Ox            0            0
+(  428)  CONT.X.2: Pimp edge is NOT allowed on Ox            0            0
+(  429)  CONT.X.3: CONT must be covered by Oxide             0            0
+(  430)  SIPROT.W.1: Minimum Salicide Block width            0            0
+(  431)  SIPROT.SP.1: Minimum Salicide Block spac            0            0
+(  432)  SIPROT.SE.1: Minimum Salicide Block to C            0            0
+(  433)  SIPROT.SE.1: Minimum Salicide Block to C            0            0
+(  434)  SIPROT.SE.2: Minimum Salicide Block to u            0            0
+(  435)  SIPROT.SE.3: Minimum Salicide Block to g            0            0
+(  436)  SIPROT.SE.3: Minimum Salicide Block to g            0            0
+(  437)  SIPROT.E.2: Minimum Active Area to Salic            0            0
+(  438)  SIPROT.E.1: Minimum Salicide Block to Ac            0            0
+(  439)  SIPROT.E.3: Minimum Salicide Block to Po            0            0
+(  440)  SIPROT.A.1: Minimum Salicide Block area             0            0
+(  441)  SIPROT.SE.4: Minimum Salicide Block to P            0            0
+(  442)  SIPROT.EA.1: Minimum Salicide Block encl            0            0
+(  443)  METAL2.E.1: Metal2 to Via1 enclosure mus            0            0
+(  444)  METAL2.E.1: Metal2 to Via1 enclosure mus            0            0
+(  445)  METAL2.E.2: Metal2 to Via1 enclosure on             0            0
+(  446)  METAL3.E.1: Metal3 to Via2 enclosure mus            0            0
+(  447)  METAL3.E.1: Metal3 to Via2 enclosure mus            0            0
+(  448)  METAL3.E.2: Metal3 to Via2 enclosure on             0            0
+(  449)  METAL4.E.1: Metal4 to Via3 enclosure mus            0            0
+(  450)  METAL4.E.1: Metal4 to Via3 enclosure mus            0            0
+(  451)  METAL4.E.2: Metal4 to Via3 enclosure on             0            0
+(  452)  METAL5.E.1: Metal5 to Via4 enclosure mus            0            0
+(  453)  METAL5.E.1: Metal5 to Via4 enclosure mus            0            0
+(  454)  METAL5.E.2: Metal5 to Via4 enclosure on             0            0
+(  455)  METAL6.E.1: Metal6 to Via5 enclosure mus            0            0
+(  456)  METAL6.E.1: Metal6 to Via5 enclosure mus            0            0
+(  457)  METAL6.E.2: Metal6 to Via5 enclosure on             0            0
+(  458)  METAL7.E.1: Metal7 to Via6 enclosure mus            0            0
+(  459)  METAL7.E.1: Metal7 to Via6 enclosure mus            0            0
+(  460)  METAL7.E.2: Metal7 to Via6 enclosure on             0            0
+(  461)  METAL8.E.1: Metal8 to Via7 enclosure mus            0            0
+(  462)  METAL8.E.1: Metal8 to Via7 enclosure mus            0            0
+(  463)  METAL8.E.2: Metal8 to Via7 enclosure on             0            0
+(  464)  METAL9.E.1: Metal9 to Via8 enclosure mus            0            0
+(  465)  METAL9.E.1: Metal9 to Via8 enclosure mus            0            0
+(  466)  METAL9.E.2: Metal9 to Via8 enclosure on             0            0
+(  467)  METAL10.E.1: Metal10 to Via9 enclosure m            0            0
+(  468)  METAL10.E.1: Metal10 to Via9 enclosure m            0            0
+(  469)  METAL10.E.2: Metal10 to Via9 enclosure o            0            0
+(  470)  METAL11.E.1: Metal11 to Via10 enclosure             0            0
+(  471)  METAL11.E.1: Metal11 to Via10 enclosure             0            0
+(  472)  METAL11.E.2: Metal11 to Via10 enclosure             0            0
+(  473)  METAL1.E.1: 0.00 >= 0.00 um                         0            0
+(  474)  METAL1.E.2: 0.03 >= 0.03 um                         0            0
+(  475)  METAL1.W.1: Metal1 width must be >= 0.06            0            0
+(  476)  METAL2.W.1: Metal2 width must be >= 0.08            0            0
+(  477)  METAL3.W.1: Metal3 width must be >= 0.08            0            0
+(  478)  METAL4.W.1: Metal4 width must be >= 0.08            0            0
+(  479)  METAL5.W.1: Metal5 width must be >= 0.08            0            0
+(  480)  METAL6.W.1: Metal6 width must be >= 0.08            0            0
+(  481)  METAL7.W.1: Metal7 width must be >= 0.08            0            0
+(  482)  METAL8.W.1: Metal8 width must be >= 0.08            0            0
+(  483)  METAL9.W.1: Metal9 width must be >= 0.08            0            0
+(  484)  METAL10.W.1: Metal10 width must be >= 0.            0            0
+(  485)  METAL11.W.1: Metal11 width must be >= 0.            0            0
+(  486)  METAL1.W.2: Metal1 width must be <= 6.0             0            0
+(  487)  METAL2.W.2: Metal2 width must be <= 6.0             0            0
+(  488)  METAL3.W.2: Metal3 width must be <= 6.0             0            0
+(  489)  METAL4.W.2: Metal4 width must be <= 6.0             0            0
+(  490)  METAL5.W.2: Metal5 width must be <= 6.0             0            0
+(  491)  METAL6.W.2: Metal6 width must be <= 6.0             0            0
+(  492)  METAL7.W.2: Metal7 width must be <= 6.0             0            0
+(  493)  METAL8.W.2: Metal8 width must be <= 6.0             0            0
+(  494)  METAL9.W.2: Metal9 width must be <= 6.0             0            0
+(  495)  METAL10.W.2: Metal10 width must be <= 6.            0            0
+(  496)  METAL11.W.2: Metal11 width must be <= 6.            0            0
+(  497)  METAL1.SP.1.1: Metal1 to Metal1 spacing             0            0
+(  498)  METAL2.SP.1.1: Metal2 to Metal2 spacing             0            0
+(  499)  METAL3.SP.1.1: Metal3 to Metal3 spacing             0            0
+(  500)  METAL4.SP.1.1: Metal4 to Metal4 spacing             0            0
+(  501)  METAL5.SP.1.1: Metal5 to Metal5 spacing             0            0
+(  502)  METAL6.SP.1.1: Metal6 to Metal6 spacing             0            0
+(  503)  METAL7.SP.1.1: Metal7 to Metal7 spacing             0            0
+(  504)  METAL8.SP.1.1: Metal8 to Metal8 spacing             0            0
+(  505)  METAL9.SP.1.1: Metal9 to Metal9 spacing             0            0
+(  506)  METAL10.SP.1.1: Metal10 to Metal10 spaci            0            0
+(  507)  METAL11.SP.1.1: Metal11 to Metal11 spaci            0            0
+(  508)  METAL1.SP.1.2: Metal1 to Metal1 spacing             0            0
+(  509)  METAL2.SP.1.2: Metal2 to Metal2 spacing             0            0
+(  510)  METAL3.SP.1.2: Metal3 to Metal3 spacing             0            0
+(  511)  METAL4.SP.1.2: Metal4 to Metal4 spacing             0            0
+(  512)  METAL5.SP.1.2: Metal5 to Metal5 spacing             0            0
+(  513)  METAL6.SP.1.2: Metal6 to Metal6 spacing             0            0
+(  514)  METAL7.SP.1.2: Metal7 to Metal7 spacing             0            0
+(  515)  METAL8.SP.1.2: Metal8 to Metal8 spacing             0            0
+(  516)  METAL9.SP.1.2: Metal9 to Metal9 spacing             0            0
+(  517)  METAL1.SP.1.3: Metal1 to Metal1 spacing             0            0
+(  518)  METAL2.SP.1.3: Metal2 to Metal2 spacing             0            0
+(  519)  METAL3.SP.1.3: Metal3 to Metal3 spacing             0            0
+(  520)  METAL4.SP.1.3: Metal4 to Metal4 spacing             0            0
+(  521)  METAL5.SP.1.3: Metal5 to Metal5 spacing             0            0
+(  522)  METAL6.SP.1.3: Metal6 to Metal6 spacing             0            0
+(  523)  METAL7.SP.1.3: Metal7 to Metal7 spacing             0            0
+(  524)  METAL8.SP.1.3: Metal8 to Metal8 spacing             0            0
+(  525)  METAL9.SP.1.3: Metal9 to Metal9 spacing             0            0
+(  526)  METAL10.SP.1.2: Metal10 to Metal10 spaci            0            0
+(  527)  METAL11.SP.1.2: Metal11 to Metal11 spaci            0            0
+(  528)  METAL1.SP.1.4: Metal1 to Metal1 spacing             0            0
+(  529)  METAL2.SP.1.4: Metal2 to Metal2 spacing             0            0
+(  530)  METAL3.SP.1.4: Metal3 to Metal3 spacing             0            0
+(  531)  METAL4.SP.1.4: Metal4 to Metal4 spacing             0            0
+(  532)  METAL5.SP.1.4: Metal5 to Metal5 spacing             0            0
+(  533)  METAL6.SP.1.4: Metal6 to Metal6 spacing             0            0
+(  534)  METAL7.SP.1.4: Metal7 to Metal7 spacing             0            0
+(  535)  METAL8.SP.1.4: Metal8 to Metal8 spacing             0            0
+(  536)  METAL9.SP.1.4: Metal9 to Metal9 spacing             0            0
+(  537)  METAL10.SP.1.3: Metal10 to Metal10 spaci            0            0
+(  538)  METAL11.SP.1.3: Metal11 to Metal11 spaci            0            0
+(  539)  METAL1.SP.1.5: Metal1 to Metal1 spacing             0            0
+(  540)  METAL2.SP.1.5: Metal2 to Metal2 spacing             0            0
+(  541)  METAL3.SP.1.5: Metal3 to Metal3 spacing             0            0
+(  542)  METAL4.SP.1.5: Metal4 to Metal4 spacing             0            0
+(  543)  METAL5.SP.1.5: Metal5 to Metal5 spacing             0            0
+(  544)  METAL6.SP.1.5: Metal6 to Metal6 spacing             0            0
+(  545)  METAL7.SP.1.5: Metal7 to Metal7 spacing             0            0
+(  546)  METAL8.SP.1.5: Metal8 to Metal8 spacing             0            0
+(  547)  METAL9.SP.1.5: Metal9 to Metal9 spacing             0            0
+(  548)  METAL10.SP.1.4: Metal10 to Metal10 spaci            0            0
+(  549)  METAL11.SP.1.4: Metal11 to Metal11 spaci            0            0
+(  550)  METAL1.SP.1.6: Metal1 to Metal1 spacing             0            0
+(  551)  METAL2.SP.1.6: Metal2 to Metal2 spacing             0            0
+(  552)  METAL3.SP.1.6: Metal3 to Metal3 spacing             0            0
+(  553)  METAL4.SP.1.6: Metal4 to Metal4 spacing             0            0
+(  554)  METAL5.SP.1.6: Metal5 to Metal5 spacing             0            0
+(  555)  METAL6.SP.1.6: Metal6 to Metal6 spacing             0            0
+(  556)  METAL7.SP.1.6: Metal7 to Metal7 spacing             0            0
+(  557)  METAL8.SP.1.6: Metal8 to Metal8 spacing             0            0
+(  558)  METAL9.SP.1.6: Metal9 to Metal9 spacing             0            0
+(  559)  METAL10.SP.1.5: Metal10 to Metal10 spaci            0            0
+(  560)  METAL11.SP.1.5: Metal11 to Metal11 spaci            0            0
+(  561)  METAL1.L.1: Metal1 non-90 degree segment            0            0
+(  562)  METAL2.L.1: Metal2 non-90 degree segment            0            0
+(  563)  METAL3.L.1: Metal3 non-90 degree segment            0            0
+(  564)  METAL4.L.1: Metal4 non-90 degree segment            0            0
+(  565)  METAL5.L.1: Metal5 non-90 degree segment            0            0
+(  566)  METAL6.L.1: Metal6 non-90 degree segment            0            0
+(  567)  METAL7.L.1: Metal7 non-90 degree segment            0            0
+(  568)  METAL8.L.1: Metal8 non-90 degree segment            0            0
+(  569)  METAL9.L.1: Metal9 non-90 degree segment            0            0
+(  570)  METAL1.SP.2: Metal1 to bent Metal1 spaci            0            0
+(  571)  METAL1.W.3: Bent Metal1 (45 degree angle            0            0
+(  572)  METAL2.SP.2: Metal2 to bent Metal2 spaci            0            0
+(  573)  METAL2.W.3: Bent Metal2 (45 degree angle            0            0
+(  574)  METAL3.SP.2: Metal3 to bent Metal3 spaci            0            0
+(  575)  METAL3.W.3: Bent Metal3 (45 degree angle            0            0
+(  576)  METAL4.SP.2: Metal4 to bent Metal4 spaci            0            0
+(  577)  METAL4.W.3: Bent Metal4 (45 degree angle            0            0
+(  578)  METAL5.SP.2: Metal5 to bent Metal5 spaci            0            0
+(  579)  METAL5.W.3: Bent Metal5 (45 degree angle            0            0
+(  580)  METAL6.SP.2: Metal6 to bent Metal6 spaci            0            0
+(  581)  METAL6.W.3: Bent Metal6 (45 degree angle            0            0
+(  582)  METAL7.SP.2: Metal7 to bent Metal7 spaci            0            0
+(  583)  METAL7.W.3: Bent Metal7 (45 degree angle            0            0
+(  584)  METAL8.SP.2: Metal8 to bent Metal8 spaci            0            0
+(  585)  METAL8.W.3: Bent Metal8 (45 degree angle            0            0
+(  586)  METAL9.SP.2: Metal9 to bent Metal9 spaci            0            0
+(  587)  METAL9.W.3: Bent Metal9 (45 degree angle            0            0
+(  588)  METAL1.SP.3: Min End of Line Spacing >=             0            0
+(  589)  METAL2.SP.3: Min End of Line Spacing >=             0            0
+(  590)  METAL3.SP.3: Min End of Line Spacing >=             0            0
+(  591)  METAL4.SP.3: Min End of Line Spacing >=             0            0
+(  592)  METAL5.SP.3: Min End of Line Spacing >=             0            0
+(  593)  METAL6.SP.3: Min End of Line Spacing >=             0            0
+(  594)  METAL7.SP.3: Min End of Line Spacing >=             0            0
+(  595)  METAL8.SP.3: Min End of Line Spacing >=             0            0
+(  596)  METAL9.SP.3: Min End of Line Spacing >=             0            0
+(  597)  METAL1.A.1: Metal1 area must be >= 0.02             0            0
+(  598)  METAL2.A.1: Metal2 area must be >= 0.02             0            0
+(  599)  METAL3.A.1: Metal3 area must be >= 0.02             0            0
+(  600)  METAL4.A.1: Metal4 area must be >= 0.02             0            0
+(  601)  METAL5.A.1: Metal5 area must be >= 0.02             0            0
+(  602)  METAL6.A.1: Metal6 area must be >= 0.02             0            0
+(  603)  METAL7.A.1: Metal7 area must be >= 0.02             0            0
+(  604)  METAL8.A.1: Metal8 area must be >= 0.02             0            0
+(  605)  METAL9.A.1: Metal9 area must be >= 0.02             0            0
+(  606)  METAL10.A.1: Metal10 area must be >= 0.1            0            0
+(  607)  METAL11.A.1: Metal11 area must be >= 0.1            0            0
+(  608)  METAL1.EA.1: Metal1 enclosed area must b            0            0
+(  609)  METAL2.EA.1: Metal2 enclosed area must b            0            0
+(  610)  METAL3.EA.1: Metal3 enclosed area must b            0            0
+(  611)  METAL4.EA.1: Metal4 enclosed area must b            0            0
+(  612)  METAL5.EA.1: Metal5 enclosed area must b            0            0
+(  613)  METAL6.EA.1: Metal6 enclosed area must b            0            0
+(  614)  METAL7.EA.1: Metal7 enclosed area must b            0            0
+(  615)  METAL8.EA.1: Metal8 enclosed area must b            0            0
+(  616)  METAL9.EA.1: Metal9 enclosed area must b            0            0
+(  617)  METAL10.EA.1: Metal10 enclosed area must            0            0
+(  618)  METAL11.EA.1: Metal11 enclosed area must            0            0
+(  619)  CMET.S.1: Minimum space of CapMetal >= 1            0            0
+(  620)  CMET.W.1: Minimum width of CapMetal >= 1            0            0
+(  621)  CMET.E.1: Minimum Metal 1 overlap of Via            0            0
+(  622)  CMET.E.1: Minimum Metal 1 overlap of Via            0            0
+(  623)  CMET.E.2: Minimum CapMetal overlap of Vi            0            0
+(  624)  CMET.E.2: Minimum CapMetal overlap of Vi            0            0
+(  625)  CMET.E.4: Minimum Metal 10 overlap of Ca            0            0
+(  626)  CMET.E.4: Minimum Metal 10 overlap of Ca            0            0
+(  627)  CMET.E.3: Minimum CapMetal extension ove            0            0
+(  628)  VIA1.W.1: Via1 shapes must be 0.07x0.07             0            0
+(  629)  VIA1.SP.1: Via1 to Via1 spacing must be             0            0
+(  630)  VIA2.W.1: Via2 shapes must be 0.07x0.07             0            0
+(  631)  VIA2.SP.1: Via2 to Via2 spacing must be             0            0
+(  632)  VIA3.W.1: Via3 shapes must be 0.07x0.07             0            0
+(  633)  VIA3.SP.1: Via3 to Via3 spacing must be             0            0
+(  634)  VIA4.W.1: Via4 shapes must be 0.07x0.07             0            0
+(  635)  VIA4.SP.1: Via4 to Via4 spacing must be             0            0
+(  636)  VIA5.W.1: Via5 shapes must be 0.07x0.07             0            0
+(  637)  VIA5.SP.1: Via5 to Via5 spacing must be             0            0
+(  638)  VIA6.W.1: Via6 shapes must be 0.07x0.07             0            0
+(  639)  VIA6.SP.1: Via6 to Via6 spacing must be             0            0
+(  640)  VIA7.W.1: Via7 shapes must be 0.07x0.07             0            0
+(  641)  VIA7.SP.1: Via7 to Via7 spacing must be             0            0
+(  642)  VIA8.W.1: Via8 shapes must be 0.07x0.07             0            0
+(  643)  VIA8.SP.1: Via8 to Via8 spacing must be             0            0
+(  644)  VIA9.W.1: Via9 shapes must be 0.18x0.18             0            0
+(  645)  VIA9.SP.1: Via9 to Via9 spacing must be             0            0
+(  646)  VIA10.W.1: Via10 shapes must be 0.18x0.1            0            0
+(  647)  VIA10.SP.1: Via10 to Via10 spacing must             0            0
+(  648)  VIA1.E.1: Metal1 to Via1 enclosure must             0            0
+(  649)  VIA1.E.1: Metal1 to Via1 enclosure must             0            0
+(  650)  VIA1.E.2: Metal1 to Via1 enclosure on op            0            0
+(  651)  VIA2.E.1: Metal2 to Via2 enclosure must             0            0
+(  652)  VIA2.E.1: Metal2 to Via2 enclosure must             0            0
+(  653)  VIA2.E.2: Metal2 to Via2 enclosure on op            0            0
+(  654)  VIA3.E.1: Metal3 to Via3 enclosure must             0            0
+(  655)  VIA3.E.1: Metal3 to Via3 enclosure must             0            0
+(  656)  VIA3.E.2: Metal3 to Via3 enclosure on op            0            0
+(  657)  VIA4.E.1: Metal4 to Via4 enclosure must             0            0
+(  658)  VIA4.E.1: Metal4 to Via4 enclosure must             0            0
+(  659)  VIA4.E.2: Metal4 to Via4 enclosure on op            0            0
+(  660)  VIA5.E.1: Metal5 to Via5 enclosure must             0            0
+(  661)  VIA5.E.1: Metal5 to Via5 enclosure must             0            0
+(  662)  VIA5.E.2: Metal5 to Via5 enclosure on op            0            0
+(  663)  VIA6.E.1: Metal6 to Via6 enclosure must             0            0
+(  664)  VIA6.E.1: Metal6 to Via6 enclosure must             0            0
+(  665)  VIA6.E.2: Metal6 to Via6 enclosure on op            0            0
+(  666)  VIA7.E.1: Metal7 to Via7 enclosure must             0            0
+(  667)  VIA7.E.1: Metal7 to Via7 enclosure must             0            0
+(  668)  VIA7.E.2: Metal7 to Via7 enclosure on op            0            0
+(  669)  VIA8.E.1: Metal8 to Via8 enclosure must             0            0
+(  670)  VIA8.E.1: Metal8 to Via8 enclosure must             0            0
+(  671)  VIA8.E.2: Metal8 to Via8 enclosure on op            0            0
+(  672)  VIA9.E.1: Metal9 to Via9 enclosure must             0            0
+(  673)  VIA9.E.1: Metal9 to Via9 enclosure must             0            0
+(  674)  VIA9.E.2: Metal9 to Via9 enclosure on op            0            0
+(  675)  VIA10.E.1: Metal10 to Via10 enclosure mu            0            0
+(  676)  VIA10.E.1: Metal10 to Via10 enclosure mu            0            0
+(  677)  VIA10.E.2: Metal10 to Via10 enclosure on            0            0
+(  678)  LATCHUP.1: The maximum distance from any            0            0
+(  679)  LATCHUP.2: The maximum distance from any            0            0
+(  680)  LATCHUP.3: Minimum I/O or ESD NMOS to PM            0            0
+(  681)  LATCHUP.3: Minimum I/O or ESD NMOS to PM            0            0
+(  682)  LATCHUP.4: Minimum I/O or ESD NMOS to PM            0            0
+(  683)  LATCHUP.4: Minimum I/O or ESD NMOS to PM            0            0
+(  684)  ESD.1: ESD gate width must be >= 10.0 um            0            0
+(  685)  ESD.4: N+ source should connect to Pad o            0            0
+(  686)  ESD.4: P+ source should connect to Pad o            0            0
+(  687)  ESD.5: NMOS I/O and ESD devices must be             0            0
+(  688)  ESD.6: PMOS I/O and ESD devices must be             0            0
+(  689)  ESD.7: P+ taps can NOT butt NMOS I/O and            0            0
+(  690)  ESD.7: N+ taps can NOT butt PMOS I/O and            0            0
+(  691)  ESD.8: N+ drains must be non-salicided (            0            0
+(  692)  ESD.8: P+ drains must be non-salicided (            0            0
+(  693)  ESD.11: Minimum SiProt to Poly gate over            0            0
+(  694)  ESD.12: Minimum enclosure of SiProt edge            0            0
+(  695)  ESD.13: Minimum SiProt to Oxide overlap             0            0
+(  696)  ESD.14: Exact gate length of NMOS and PM            0            0
+(  697)  ESD.15: Minimu Poly gate to Contact spac            0            0
+(  698)  ESD.15: Minimu Poly gate to Contact spac            0            0
+(  699)  BONDPAD.E.1: Metal1 to Bondpad enclosure            0            0
+(  700)  BONDPAD.E.1: Metal1 to Bondpad enclosure            0            0
+(  701)  BONDPAD.SP.2: Bondpad Metal1 to Metal1 s            0            0
+(  702)  BONDPAD.E.1: Metal2 to Bondpad enclosure            0            0
+(  703)  BONDPAD.E.1: Metal2 to Bondpad enclosure            0            0
+(  704)  BONDPAD.SP.2: Bondpad Metal2 to Metal2 s            0            0
+(  705)  BONDPAD.E.1: Metal3 to Bondpad enclosure            0            0
+(  706)  BONDPAD.E.1: Metal3 to Bondpad enclosure            0            0
+(  707)  BONDPAD.SP.2: Bondpad Metal3 to Metal3 s            0            0
+(  708)  BONDPAD.E.1: Metal4 to Bondpad enclosure            0            0
+(  709)  BONDPAD.E.1: Metal4 to Bondpad enclosure            0            0
+(  710)  BONDPAD.SP.2: Bondpad Metal4 to Metal4 s            0            0
+(  711)  BONDPAD.E.1: Metal5 to Bondpad enclosure            0            0
+(  712)  BONDPAD.E.1: Metal5 to Bondpad enclosure            0            0
+(  713)  BONDPAD.SP.2: Bondpad Metal5 to Metal5 s            0            0
+(  714)  BONDPAD.E.1: Metal6 to Bondpad enclosure            0            0
+(  715)  BONDPAD.E.1: Metal6 to Bondpad enclosure            0            0
+(  716)  BONDPAD.SP.2: Bondpad Metal6 to Metal6 s            0            0
+(  717)  BONDPAD.E.1: Metal7 to Bondpad enclosure            0            0
+(  718)  BONDPAD.E.1: Metal7 to Bondpad enclosure            0            0
+(  719)  BONDPAD.SP.2: Bondpad Metal7 to Metal7 s            0            0
+(  720)  BONDPAD.E.1: Metal8 to Bondpad enclosure            0            0
+(  721)  BONDPAD.E.1: Metal8 to Bondpad enclosure            0            0
+(  722)  BONDPAD.SP.2: Bondpad Metal8 to Metal8 s            0            0
+(  723)  BONDPAD.E.1: Metal9 to Bondpad enclosure            0            0
+(  724)  BONDPAD.E.1: Metal9 to Bondpad enclosure            0            0
+(  725)  BONDPAD.SP.2: Bondpad Metal9 to Metal9 s            0            0
+(  726)  BONDPAD.E.1: Metal10 to Bondpad enclosur            0            0
+(  727)  BONDPAD.E.1: Metal10 to Bondpad enclosur            0            0
+(  728)  BONDPAD.SP.2: Bondpad Metal10 to Metal10            0            0
+(  729)  BONDPAD.E.1: Metal11 to Bondpad enclosur            0            0
+(  730)  BONDPAD.E.1: Metal11 to Bondpad enclosur            0            0
+(  731)  BONDPAD.SP.2: Bondpad Metal11 to Metal11            0            0
+(  732)  BONDPAD.W.1: Bondpad width must be >= 45            0            0
+(  733)  BONDPAD.W.1: Bondpad width must be >= 45            0            0
+(  734)  BONDPAD.SP.1: Bondpad to Bondpad spacing            0            0
+(  735)  BONDPAD.B.1B: Bondpad Metal1 beveled seg            0            0
+(  736)  BONDPAD.B.1B: Bondpad Metal2 beveled seg            0            0
+(  737)  BONDPAD.B.1B: Bondpad Metal3 beveled seg            0            0
+(  738)  BONDPAD.B.1B: Bondpad Metal4 beveled seg            0            0
+(  739)  BONDPAD.B.1B: Bondpad Metal5 beveled seg            0            0
+(  740)  BONDPAD.B.1B: Bondpad Metal6 beveled seg            0            0
+(  741)  BONDPAD.B.1B: Bondpad Metal7 beveled seg            0            0
+(  742)  BONDPAD.B.1B: Bondpad Metal8 beveled seg            0            0
+(  743)  BONDPAD.B.1B: Bondpad Metal9 beveled seg            0            0
+(  744)  BONDPAD.B.1B: Bondpad Metal10 beveled se            0            0
+(  745)  BONDPAD.B.1B: Bondpad Metal11 beveled se            0            0
+(  746)  BONDPAD.SP.3: Bondpad Via1 to Bondpad Vi            0            0
+(  747)  BONDPAD.SP.3: Bondpad Via2 to Bondpad Vi            0            0
+(  748)  BONDPAD.SP.3: Bondpad Via3 to Bondpad Vi            0            0
+(  749)  BONDPAD.SP.3: Bondpad Via4 to Bondpad Vi            0            0
+(  750)  BONDPAD.SP.3: Bondpad Via5 to Bondpad Vi            0            0
+(  751)  BONDPAD.SP.3: Bondpad Via6 to Bondpad Vi            0            0
+(  752)  BONDPAD.SP.4: Bondpad Via7 to Bondpad Vi            0            0
+(  753)  BONDPAD.SP.4: Bondpad Via8 to Bondpad Vi            0            0
+(  754)  BONDPAD.SP.4: Bondpad Via9 to Bondpad Vi            0            0
+(  755)  BONDPAD.SP.4: Bondpad Via10 to Bondpad V            0            0
+(  756)  BONDPAD.E.2: Bondpad Metal1 to Via1 encl            0            0
+(  757)  BONDPAD.E.2: Bondpad Metal1 to Via1 encl            0            0
+(  758)  BONDPAD.E.2: Bondpad Metal2 to Via2 encl            0            0
+(  759)  BONDPAD.E.2: Bondpad Metal2 to Via2 encl            0            0
+(  760)  BONDPAD.E.2: Bondpad Metal3 to Via3 encl            0            0
+(  761)  BONDPAD.E.2: Bondpad Metal3 to Via3 encl            0            0
+(  762)  BONDPAD.E.2: Bondpad Metal4 to Via4 encl            0            0
+(  763)  BONDPAD.E.2: Bondpad Metal4 to Via4 encl            0            0
+(  764)  BONDPAD.E.2: Bondpad Metal5 to Via5 encl            0            0
+(  765)  BONDPAD.E.2: Bondpad Metal5 to Via5 encl            0            0
+(  766)  BONDPAD.E.2: Bondpad Metal6 to Via6 encl            0            0
+(  767)  BONDPAD.E.2: Bondpad Metal6 to Via6 encl            0            0
+(  768)  BONDPAD.E.3: Bondpad Metal7 to Via7 encl            0            0
+(  769)  BONDPAD.E.3: Bondpad Metal7 to Via7 encl            0            0
+(  770)  BONDPAD.E.3: Bondpad Metal8 to Via8 encl            0            0
+(  771)  BONDPAD.E.3: Bondpad Metal8 to Via8 encl            0            0
+(  772)  BONDPAD.E.3: Bondpad Metal9 to Via9 encl            0            0
+(  773)  BONDPAD.E.3: Bondpad Metal9 to Via9 encl            0            0
+(  774)  BONDPAD.E.3: Bondpad Metal9 to Via10 enc            0            0
+(  775)  BONDPAD.E.3: Bondpad Metal9 to Via10 enc            0            0
+(  776)  BONDPAD.E.2: Bondpad Metal2 to Via1 encl            0            0
+(  777)  BONDPAD.E.2: Bondpad Metal2 to Via1 encl            0            0
+(  778)  BONDPAD.E.2: Bondpad Metal3 to Via2 encl            0            0
+(  779)  BONDPAD.E.2: Bondpad Metal3 to Via2 encl            0            0
+(  780)  BONDPAD.E.2: Bondpad Metal4 to Via3 encl            0            0
+(  781)  BONDPAD.E.2: Bondpad Metal4 to Via3 encl            0            0
+(  782)  BONDPAD.E.2: Bondpad Metal5 to Via4 encl            0            0
+(  783)  BONDPAD.E.2: Bondpad Metal5 to Via4 encl            0            0
+(  784)  BONDPAD.E.2: Bondpad Metal6 to Via5 encl            0            0
+(  785)  BONDPAD.E.2: Bondpad Metal6 to Via5 encl            0            0
+(  786)  BONDPAD.E.2: Bondpad Metal7 to Via6 encl            0            0
+(  787)  BONDPAD.E.2: Bondpad Metal7 to Via6 encl            0            0
+(  788)  BONDPAD.E.3: Bondpad Metal8 to Via7 encl            0            0
+(  789)  BONDPAD.E.3: Bondpad Metal8 to Via7 encl            0            0
+(  790)  BONDPAD.E.3: Bondpad Metal9 to Via8 encl            0            0
+(  791)  BONDPAD.E.3: Bondpad Metal9 to Via8 encl            0            0
+(  792)  BONDPAD.E.3: Bondpad Metal10 to Via9 enc            0            0
+(  793)  BONDPAD.E.3: Bondpad Metal10 to Via9 enc            0            0
+(  794)  BONDPAD.E.3: Bondpad Metal11 to Via10 en            0            0
+(  795)  BONDPAD.E.3: Bondpad Metal11 to Via10 en            0            0
+(  796)  BONDPAD.SP.6: Bondpad Metal1 to Bondpad             0            0
+(  797)  BONDPAD.SP.6: Bondpad Metal1 to Bondpad             0            0
+(  798)  BONDPAD.SP.6: Bondpad Metal2 to Bondpad             0            0
+(  799)  BONDPAD.SP.6: Bondpad Metal2 to Bondpad             0            0
+(  800)  BONDPAD.SP.6: Bondpad Metal3 to Bondpad             0            0
+(  801)  BONDPAD.SP.6: Bondpad Metal3 to Bondpad             0            0
+(  802)  BONDPAD.SP.6: Bondpad Metal4 to Bondpad             0            0
+(  803)  BONDPAD.SP.6: Bondpad Metal4 to Bondpad             0            0
+(  804)  BONDPAD.SP.6: Bondpad Metal5 to Bondpad             0            0
+(  805)  BONDPAD.SP.6: Bondpad Metal5 to Bondpad             0            0
+(  806)  BONDPAD.SP.6: Bondpad Metal6 to Bondpad             0            0
+(  807)  BONDPAD.SP.6: Bondpad Metal6 to Bondpad             0            0
+(  808)  BONDPAD.SP.6: Bondpad Metal7 to Bondpad             0            0
+(  809)  BONDPAD.SP.6: Bondpad Metal7 to Bondpad             0            0
+(  810)  BONDPAD.SP.6: Bondpad Metal8 to Bondpad             0            0
+(  811)  BONDPAD.SP.6: Bondpad Metal8 to Bondpad             0            0
+(  812)  BONDPAD.SP.6: Bondpad Metal9 to Bondpad             0            0
+(  813)  BONDPAD.SP.6: Bondpad Metal9 to Bondpad             0            0
+(  814)  BONDPAD.SP.6: Bondpad Metal10 to Bondpad            0            0
+(  815)  BONDPAD.SP.6: Bondpad Metal10 to Bondpad            0            0
+(  816)  BONDPAD.SP.7: Bondpad Via1 array to Bond            0            0
+(  817)  BONDPAD.SP.7: Bondpad Via2 array to Bond            0            0
+(  818)  BONDPAD.SP.7: Bondpad Via3 array to Bond            0            0
+(  819)  BONDPAD.SP.7: Bondpad Via4 array to Bond            0            0
+(  820)  BONDPAD.SP.7: Bondpad Via5 array to Bond            0            0
+(  821)  BONDPAD.SP.7: Bondpad Via6 array to Bond            0            0
+(  822)  BONDPAD.SP.7: Bondpad Via7 array to Bond            0            0
+(  823)  BONDPAD.SP.7: Bondpad Via8 array to Bond            0            0
+(  824)  BONDPAD.SP.7: Bondpad Via9 array to Bond            0            0
+(  825)  BONDPAD.SP.7: Bondpad Via10 array to Bon            0            0
+(  826)  OXIDER.W.1.1: Minimum Active Resistor wi            0            0
+(  827)  POLYR.W.1.1: Minimum Poly resistor width            0            0
+--------------------------------------------------------------------------------
+Total  errors:                                               0            0
+--------------------------------------------------------------------------------
